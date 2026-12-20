@@ -1,9 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-20T17:00:46.981Z",
-  "source": "home",
-  "repo": "BoffeeH/dsh-config",
-  "branch": "main",
+  "generatedAt": "2026-12-20T18:21:14.087Z",
   "plugins": [
     {
       "name": "@local/dsh-agent-live",
@@ -174,12 +171,6 @@
     "@local/dsh-turn-notify": {
       "maxChars": 50,
       "idleSeconds": 30
-    },
-    "@deepseek-ai/dsh-plugin-market": {
-      "indexes": [
-        "https://cdn.jsdelivr.net/gh/realguan/dsh-plugin-market@dist/dsh-index.json",
-        "git+https://github.com/BoffeeH/dsh-plugins.git"
-      ]
     },
     "dsh-whale-widget": {
       "size": {
@@ -621,6 +612,12 @@
           }
         }
       }
+    },
+    "@deepseek-ai/dsh-experimental-plugin-market-bundle": {
+      "indexes": [
+        "https://cdn.jsdelivr.net/gh/realguan/dsh-plugin-market@dist/dsh-index.json",
+        "git+https://github.com/BoffeeH/dsh-plugins.git"
+      ]
     }
   }
 }
