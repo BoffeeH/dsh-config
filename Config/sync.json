@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-20T18:21:14.087Z",
+  "generatedAt": "2026-12-20T18:49:20.287Z",
   "plugins": [
     {
       "name": "@local/dsh-agent-live",
@@ -16,12 +16,12 @@
     {
       "name": "@local/dsh-context-health",
       "title": "上下文健康提醒",
-      "version": "1.4.1",
+      "version": "1.5.0",
       "enabled": true,
       "source": {
         "kind": "git",
         "label": "GitHub 插件索引",
-        "spec": "git+https://github.com/BoffeeH/dsh-plugins.git#ae413b0c09ce7fbeba82d88aa077e0f96fa7ae16&path:/dsh-context-health"
+        "spec": "git+https://github.com/BoffeeH/dsh-plugins.git#2b5c18f2bc6d11fea71423124b4a3bac3190ca5d&path:/dsh-context-health"
       }
     },
     {
