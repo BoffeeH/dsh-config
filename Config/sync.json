@@ -148,6 +148,10 @@
         }
       ]
     },
+    "sessionTitle": {
+      "targetWords": 3,
+      "targetCjkCharacters": 6
+    },
     "locale": "zh",
     "theme": "system",
     "notifications": {
