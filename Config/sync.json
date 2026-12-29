@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-29T02:13:35.556Z",
+  "generatedAt": "2026-12-29T02:33:23.078Z",
   "plugins": [
     {
       "name": "@local/dsh-context-health",
@@ -21,7 +21,7 @@
       "source": {
         "kind": "git",
         "label": "GitHub 插件索引",
-        "spec": "git+https://github.com/BoffeeH/dsh-plugins.git#ae413b0c09ce7fbeba82d88aa077e0f96fa7ae16&path:/dsh-turn-notify"
+        "spec": "git+https://github.com/BoffeeH/dsh-plugins.git#d28dd7ee916139dbdb3d26777645e1ce00730e9c&path:/dsh-turn-notify"
       }
     },
     {
@@ -82,12 +82,12 @@
     {
       "name": "@local/dsh-gitsnap",
       "title": "GitSnap 快照",
-      "version": "2.9.1",
+      "version": "2.9.2",
       "enabled": true,
       "source": {
         "kind": "git",
         "label": "GitHub 插件索引",
-        "spec": "git+https://github.com/BoffeeH/dsh-plugins.git#14de42be20d5d917b3606f5299a4e7a49ae27a32&path:/dsh-gitsnap"
+        "spec": "git+https://github.com/BoffeeH/dsh-plugins.git#9c842285f31160ab0cbeb4188a7abd7065742c6e&path:/dsh-gitsnap"
       }
     },
     {
@@ -174,7 +174,7 @@
       "model": "deepseek-flash"
     },
     "reasoningEffort": "high",
-    "transcriptView": "standard",
+    "transcriptView": "compact",
     "performanceUsage": "detailed",
     "subagent": {
       "enabled": true,
@@ -228,6 +228,9 @@
     "@local/dsh-quick-switch": {
       "cycle": false,
       "boundaryNotice": false
+    },
+    "@local/dsh-agent-live": {
+      "theme": "naruto"
     },
     "dsh-whale-widget": {
       "size": {
@@ -669,9 +672,6 @@
           }
         }
       }
-    },
-    "@local/dsh-agent-live": {
-      "theme": "naruto"
     }
   }
 }
