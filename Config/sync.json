@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-29T02:33:23.078Z",
+  "generatedAt": "2026-12-31T10:02:23.318Z",
   "plugins": [
     {
       "name": "@local/dsh-context-health",
       "title": "上下文健康提醒",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "enabled": true,
       "source": {
         "kind": "git",
         "label": "GitHub 插件索引",
-        "spec": "git+https://github.com/BoffeeH/dsh-plugins.git#155c10b806b1df4e48391e006b2edb44f644206b&path:/dsh-context-health"
+        "spec": "git+https://github.com/BoffeeH/dsh-plugins.git#3e8ac97e144ca3cbc589e6788a010d0358174207&path:/dsh-context-health"
       }
     },
     {
@@ -82,12 +82,12 @@
     {
       "name": "@local/dsh-gitsnap",
       "title": "GitSnap 快照",
-      "version": "2.9.2",
+      "version": "2.9.3",
       "enabled": true,
       "source": {
         "kind": "git",
         "label": "GitHub 插件索引",
-        "spec": "git+https://github.com/BoffeeH/dsh-plugins.git#9c842285f31160ab0cbeb4188a7abd7065742c6e&path:/dsh-gitsnap"
+        "spec": "git+https://github.com/BoffeeH/dsh-plugins.git#5abdc2c8310b03f17363ca839c9ab39e6872891f&path:/dsh-gitsnap"
       }
     },
     {
@@ -104,12 +104,12 @@
     {
       "name": "@local/dsh-config-sync",
       "title": "个人配置同步",
-      "version": "0.8.0",
+      "version": "0.9.0",
       "enabled": true,
       "source": {
         "kind": "git",
         "label": "GitHub 插件索引",
-        "spec": "git+https://github.com/BoffeeH/dsh-plugins.git#f2e8e8d4e95c0753aa9c3a648ee3f44b89659d4f&path:/dsh-config-sync"
+        "spec": "git+https://github.com/BoffeeH/dsh-plugins.git#3371936d4de735974681a37b110eff5210f71935&path:/dsh-config-sync"
       }
     },
     {
@@ -165,6 +165,17 @@
         "kind": "npm",
         "label": "插件市场",
         "spec": "dsh-whale-widget@0.4.3"
+      }
+    },
+    {
+      "name": "@local/dsh-compaction-snapshots",
+      "title": "保留式上下文压缩",
+      "version": "0.1.0",
+      "enabled": true,
+      "source": {
+        "kind": "git",
+        "label": "GitHub 插件索引",
+        "spec": "git+https://github.com/BoffeeH/dsh-plugins.git#f172218aa482282e62734b7e03bba4c8130ebc31&path:/dsh-compaction-snapshots"
       }
     }
   ],
@@ -672,6 +683,9 @@
           }
         }
       }
+    },
+    "@local/dsh-compaction-snapshots": {
+      "maxSnapshots": 5
     }
   }
 }
