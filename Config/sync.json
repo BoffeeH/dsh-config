@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-31T10:02:23.318Z",
+  "generatedAt": "2027-01-01T18:21:41.499Z",
   "plugins": [
     {
       "name": "@local/dsh-context-health",
@@ -137,23 +137,12 @@
     {
       "name": "dsh-live-compact",
       "title": "dsh-live-compact",
-      "version": "1.2.2",
+      "version": "1.4.3",
       "enabled": false,
       "source": {
         "kind": "npm",
         "label": "插件市场",
-        "spec": "dsh-live-compact@1.2.2"
-      }
-    },
-    {
-      "name": "dsh-mobile-plugin",
-      "title": "移动端插件",
-      "version": "0.5.222",
-      "enabled": false,
-      "source": {
-        "kind": "npm",
-        "label": "插件市场",
-        "spec": "dsh-mobile-plugin@0.5.222"
+        "spec": "dsh-live-compact@1.4.3"
       }
     },
     {
